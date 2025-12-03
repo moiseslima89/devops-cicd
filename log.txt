@@ -1,0 +1,4 @@
+Este é o conteudo do meu primeiro arquivo no bash do linux
+nova linha
+nova linha com vi
+

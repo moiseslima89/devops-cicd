@@ -1,0 +1,18 @@
+name: Devops Workflow
+
+on:
+  push:
+    branches:
+      -main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: checkout de Código
+        uses: actions/checkout@v6
+
+
+      - name: Mostrar Mensagem
+        run: echo "Olá, Mundo Devops!"
